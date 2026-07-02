@@ -1,0 +1,8 @@
+the_ROM_image:
+{
+    [fsbl_config] a53_x64
+    [bootloader]    top/zynqmp_fsbl/fsbl_a53.elf
+    [pmufw_image]   top/zynqmp_pmufw/pmufw.elf
+    [destination_device=pl] top/hw/top.bit
+    [destination_cpu=a53-0, exception_level=el-2] hello/Debug/hello.elf
+}

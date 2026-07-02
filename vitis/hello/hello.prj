@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="hello" location="/home/tangrui/ZYNQ_project/19_pl_read_write_ps_ddr/vitis/hello" platform="/home/tangrui/ZYNQ_project/19_pl_read_write_ps_ddr/vitis/top/export/top/top.xpfm" platformUID="xilinx:::0.0(custom)" systemProject="hello_system" sysConfig="top" runtime="C/C++" cpu="standalone_domain" cpuInstance="psu_cortexa53_0" os="standalone" mssSignature="3714d91edc9e3c18ce57905708ca91cb">
+  <configuration name="Debug" id="xilinx.gnu.arm.a53.exe.debug.1430440199" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.arm.a53.exe.release.1574347934" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>

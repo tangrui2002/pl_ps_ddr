@@ -1,0 +1,42 @@
+# Vivado build artifacts
+vivado/pl_read_write_ps_ddr.cache/
+vivado/pl_read_write_ps_ddr.runs/
+vivado/pl_read_write_ps_ddr.hw/
+vivado/pl_read_write_ps_ddr.sim/
+vivado/pl_read_write_ps_ddr.ip_user_files/
+vivado/*.jou
+vivado/*.log
+vivado/.Xil/
+
+# Vitis build artifacts
+vitis/.Xil/
+vitis/.analytics
+vitis/.metadata/
+vitis/_ide/
+vitis/IDE.log
+vitis/top/export/
+vitis/top/logs/
+vitis/top/hw/
+vitis/top/platform.tcl
+vitis/top/resources/
+vitis/hello/Debug/
+vitis/hello/_ide/
+vitis/hello_system/
+vitis/top.bit
+vitis/BOOT.BIN
+
+# Auto-generated
+vitis/psu_init*
+vitis/top/zynqmp_fsbl/
+vitis/top/zynqmp_pmufw/
+vitis/top/psu_cortexa53_0/
+
+# Boot image copy
+bootimage/
+
+# Reasonix
+.reasonix/
+
+# OS files
+.DS_Store
+Thumbs.db
