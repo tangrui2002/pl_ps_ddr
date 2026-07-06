@@ -13,7 +13,7 @@
 | Path | Contents |
 |------|----------|
 | `vivado/` | PL hardware: `top.v`, `mem_test.v`, `aq_axi_master.v`, block design, XDC constraints, `.xpr` project |
-| `vitis/` | PS software: `helloworld.c`, auto-build TCL (`build_vitis.tcl`), `boot.bif`, exported `.xsa`, build artifacts |
+| `vitis/` | PS software: `helloworld.c` (KNN demo), auto-build TCL (`build_vitis.tcl`), `boot.bif`, exported `.xsa`, build artifacts |
 | `bootimage/` | Deployable `BOOT.BIN` copy |
 
 ## Commands
@@ -38,7 +38,9 @@ cd vitis/auto_create_vitis && xsct build_vitis.tcl
 ## Conventions
 
 - **Signal naming** — snake_case with burst/wr/rd/axim prefixes (`rd_burst_data_valid`, `M_AXI_AWADDR`)
-- **FSM states** — `IDLE`, `WAIT_ARM`, `READ_DATA`, `WRITE_DATA`, `WR_DONE` are `ALL_CAPS` localparams
+- **FSM states** — `WAIT_GO`, `READ_QUERY`, `READ_INPUT`, `WRITE_RESULTS`, `WRITE_DONE` are `ALL_CAPS` localparams
+- **DDR address map** — word addresses (×8 = AXI byte): CTRL=`0x02000000`, QUERY=`0x02000001`, INPUT=`0x02000002`, OUTPUT=`0x02000100`
+- **Control protocol** — GO=`0xA5A5…` / DONE=`0x5A5A…` handshake via single-word AXI read/write to CTRL_ADDR
 - **Debug attributes** — PL debug probes use `(*mark_debug="true"*)` on Verilog port declarations
 - **Module parameterization** — `#(parameter MEM_DATA_BITS=64, ADDR_BITS=32)` style
 - **Header format** — All `.v` sources share a Company/Engineer/Create Date/Revision block (ALINX黑金)

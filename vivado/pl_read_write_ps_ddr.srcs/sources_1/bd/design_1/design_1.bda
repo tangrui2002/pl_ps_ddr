@@ -266,6 +266,25 @@
             },
             "V7": {
                 "VT": "AC",
+                "BA": "0x0000600000000",
+                "HA": "0x00007FFFFFFFF",
+                "BP": "C_BASEADDR",
+                "HP": "C_HIGHADDR",
+                "MA": "S_AXI_HP0",
+                "MX": "/",
+                "MI": "S_AXI_HP0",
+                "MS": "SEG_zynq_ultra_ps_e_0_HP0_PCIE_HIGH1",
+                "MV": ":::",
+                "SX": "/zynq_ultra_ps_e_0",
+                "SI": "S_AXI_HP0_FPD",
+                "MM": "SAXIGP2",
+                "SS": "HP0_PCIE_HIGH1",
+                "SV": "xilinx.com:ip:zynq_ultra_ps_e:3.5",
+                "TM": "both",
+                "TU": "memory"
+            },
+            "V8": {
+                "VT": "AC",
                 "BA": "0x0000800000000",
                 "HA": "0x0000FFFFFFFFF",
                 "BP": "C_BASEADDR",
@@ -279,6 +298,25 @@
                 "SI": "S_AXI_HP0_FPD",
                 "MM": "SAXIGP2",
                 "SS": "HP0_DDR_HIGH",
+                "SV": "xilinx.com:ip:zynq_ultra_ps_e:3.5",
+                "TM": "both",
+                "TU": "memory"
+            },
+            "V9": {
+                "VT": "AC",
+                "BA": "0x0008000000000",
+                "HA": "0x000BFFFFFFFFF",
+                "BP": "C_BASEADDR",
+                "HP": "C_HIGHADDR",
+                "MA": "S_AXI_HP0",
+                "MX": "/",
+                "MI": "S_AXI_HP0",
+                "MS": "SEG_zynq_ultra_ps_e_0_HP0_PCIE_HIGH2",
+                "MV": ":::",
+                "SX": "/zynq_ultra_ps_e_0",
+                "SI": "S_AXI_HP0_FPD",
+                "MM": "SAXIGP2",
+                "SS": "HP0_PCIE_HIGH2",
                 "SV": "xilinx.com:ip:zynq_ultra_ps_e:3.5",
                 "TM": "both",
                 "TU": "memory"
@@ -315,6 +353,16 @@
             },
             {
                 "src": "V7",
+                "trg": "V2",
+                "EH": "2"
+            },
+            {
+                "src": "V8",
+                "trg": "V2",
+                "EH": "2"
+            },
+            {
+                "src": "V9",
                 "trg": "V2",
                 "EH": "2"
             }

@@ -96,7 +96,7 @@ wire         M_AXI_RREADY;
 mem_test
 #(
 	.MEM_DATA_BITS(64),
-	.ADDR_BITS(27)
+	.ADDR_BITS(32)
 )
 mem_test_m0
 (

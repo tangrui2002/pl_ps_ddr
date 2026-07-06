@@ -3529,6 +3529,16 @@
                 "offset": "0x00000FF000000",
                 "range": "16M"
               },
+              "SEG_zynq_ultra_ps_e_0_HP0_PCIE_HIGH1": {
+                "address_block": "/zynq_ultra_ps_e_0/SAXIGP2/HP0_PCIE_HIGH1",
+                "offset": "0x0000600000000",
+                "range": "8G"
+              },
+              "SEG_zynq_ultra_ps_e_0_HP0_PCIE_HIGH2": {
+                "address_block": "/zynq_ultra_ps_e_0/SAXIGP2/HP0_PCIE_HIGH2",
+                "offset": "0x0008000000000",
+                "range": "256G"
+              },
               "SEG_zynq_ultra_ps_e_0_HP0_PCIE_LOW": {
                 "address_block": "/zynq_ultra_ps_e_0/SAXIGP2/HP0_PCIE_LOW",
                 "offset": "0x00000E0000000",
